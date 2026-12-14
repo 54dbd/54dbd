@@ -7,7 +7,7 @@ Full-Stack Engineer · AI Researcher · Independent Builder
 
 🚀 Building products across AI, Web, Mobile, and Games
 
-🌐 Portfolio: [rosszhu.org](https://rosszhu.org)
+🌐 Portfolio: [rosszhu.com](https://rosszhu.com)
 
 ---
 
